@@ -1,0 +1,20 @@
+
+**** Build of configuration FLASH for project PWM ****
+
+"C:\\Freescale\\CW MCU v11.1\\gnu\\bin\\mingw32-make" -j24 all 
+'Building file: ../Sources/main.c'
+'Executing target #3 ../Sources/main.c'
+'Invoking: ARM Ltd Windows GCC C Compiler'
+"C:/Freescale/CW MCU v11.1/Cross_Tools/arm-none-eabi-gcc-4_7_3/bin/arm-none-eabi-gcc" "../Sources/main.c" @"Sources/main.args" -MMD -MP -MF"Sources/main.d" -o"Sources/main.o"
+'Finished building: ../Sources/main.c'
+' '
+'Building target: PWM.elf'
+'Executing target #9 PWM.elf'
+'Invoking: ARM Ltd Windows GCC C Linker'
+"C:/Freescale/CW MCU v11.1/Cross_Tools/arm-none-eabi-gcc-4_7_3/bin/arm-none-eabi-gcc"    @"PWM.args" -o"PWM.elf"
+'Finished building target: PWM.elf'
+' '
+C:/Freescale/CW MCU v11.1/gnu/bin/mingw32-make --no-print-directory post-build
+'HexGenration'
+"C:/Program Files (x86)/GNU Arm Embedded Toolchain/10 2021.10/arm-none-eabi/bin/objcopy.exe" -O ihex "PWM.elf" "PWM.hex"
+' '
